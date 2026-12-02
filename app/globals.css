@@ -144,14 +144,18 @@
 .password-control [data-slot="input"] { padding-right: 46px; }
 .password-toggle { position: absolute; top: 0; right: 0; display: grid; width: 44px; height: 46px; place-items: center; border: 0; background: transparent; color: #84958e; }
 .password-toggle svg { width: 17px; height: 17px; }
-.remember-field { flex-direction: row; align-items: center; gap: 9px !important; }
-.remember-field [data-slot="field-label"] { color: #73847d; font-size: 11px; font-weight: 500; }
-.remember-field [data-slot="checkbox"] { width: 16px; height: 16px; }
+.auth-agreement-field { flex-direction: row; align-items: center; gap: 9px !important; }
+.auth-agreement-field [data-slot="field-label"] { color: #73847d; font-size: 11px; font-weight: 500; }
+.auth-agreement-field [data-slot="checkbox"] { width: 16px; height: 16px; }
 .auth-submit { width: 100%; height: 47px; border-radius: 10px; background: #3e8979; font-size: 13px; font-weight: 650; }
 .auth-submit:hover { background: #347969; }
 .auth-switch { margin: 23px 0 0; color: #86948f; text-align: center; font-size: 12px; }
 .auth-switch a, .text-link { color: #3d8374; font-weight: 700; text-decoration: none; }
 .auth-switch a:hover, .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.auth-forgot-link { display: flex; justify-content: flex-end; margin-top: -7px; }
+.auth-forgot-link a { color: #3d8374; font-size: 11px; font-weight: 650; text-decoration: none; }
+.auth-forgot-link a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.auth-email-destination { color: #4a7565 !important; font-weight: 650; overflow-wrap: anywhere; }
 .auth-security { display: flex; align-items: center; justify-content: center; gap: 7px; margin-top: 26px; color: #9aa9a3; font-size: 10px; }
 .auth-security svg { width: 14px; height: 14px; color: #73a495; }
 .form-message { margin: 0; border-radius: 9px; padding: 11px 13px; font-size: 12px; line-height: 1.6; }

@@ -40,9 +40,9 @@ export function HistoryView() {
     return !entry.log
   })
   const groups = useMemo(() => {
-    const map = new Map<string, HistoryDoseEntry[]>()
-    visibleEntries.forEach((entry) => map.set(entry.date, [...(map.get(entry.date) ?? []), entry]))
-    return Array.from(map.entries())
+    const entriesByDate = new Map<string, HistoryDoseEntry[]>()
+    visibleEntries.forEach((entry) => entriesByDate.set(entry.date, [...(entriesByDate.get(entry.date) ?? []), entry]))
+    return Array.from(entriesByDate.entries())
   }, [visibleEntries])
   const dailyCounts = useMemo(() => {
     const rowsByDay = new Map<string, HistoryDoseEntry[]>()
